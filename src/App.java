@@ -6,11 +6,12 @@ public class App {
         if(n<=1) return 1;
         return fibonacci(n-1)+fibonacci(n-2);
     }
+    
     public static void main(String[] args) throws Exception {
         Scanner leer = new Scanner(System.in);
         int numero;
 
-        System.out.println("Ingresa un numero para la serie fibonacci: ");
+        System.out.println("Ingresa un número de posición para la serie fibonacci: ");
         numero = leer.nextInt();
 
         for(int i=0;i<=numero;i++){
